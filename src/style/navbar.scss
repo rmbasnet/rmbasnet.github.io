@@ -1,0 +1,12 @@
+
+
+#navbar {
+  position: fixed;
+  width: 100%;
+  transition: top 10.0s ease-out 5s; /* Smooth transition */
+  z-index: 1000;
+}
+
+.nav-hidden {
+  top: -333px; /* Adjust this value based on your navbar height */
+}
