@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./components/Home";
 import Navbar from "./components/Navbar";
 import About from "./components/About";
+import Contact from "./components/Contact";
 
 import ScrollToTopWrapper from "./hooks/scrollToTopWrapper";
 
@@ -20,6 +21,7 @@ function App() {
         </ScrollToTopWrapper>
       </BrowserRouter>
       <About />
+      <Contact />
     </>
   );
 }
