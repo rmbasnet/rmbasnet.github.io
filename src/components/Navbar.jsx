@@ -3,6 +3,8 @@ import "../style/navbar.scss";
 
 function Navbar() {
   const navbarRef = useRef(null);
+  const ulRef = useRef(null);
+  const liRef = useRef(null);
   const [lastScrollY, setLastScrollY] = React.useState(0);
 
   useEffect(() => {
@@ -14,8 +16,12 @@ function Navbar() {
       const scrollY = window.pageYOffset;
       if (scrollY > 100) {
         navbar.classList.remove("nav-hidden");
+        navbar.classList.add("ul-list");
+        navbar.classList.add("li-list");
       } else {
         navbar.classList.add("nav-hidden");
+        navbar.classList.remove("ul-list");
+        navbar.classList.remove("li-list");
       }
       setLastScrollY(scrollY);
     };
@@ -23,44 +29,22 @@ function Navbar() {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, [lastScrollY]);
-  //   const navbarRef = useRef(null);
-  //   const [lastScrollY, setLastScrollY] = React.useState(0);
-
-  //   useEffect(() => {
-  //     const navbar = navbarRef.current;
-  //     if (!navbar) return;
-
-  //     const handleScroll = () => {
-  //       const scrollY = window.pageYOffset;
-  //       if (scrollY > lastScrollY && scrollY > 100) {
-  //         // Scrolling down & past the header height
-  //         navbar.classList.remove("nav-hidden");
-  //       } else {
-  //         navbar.classList.add("nav-hidden");
-  //         // Scrolling up or at the top
-  //       }
-  //       setLastScrollY(scrollY);
-  //     };
-
-  //     window.addEventListener("scroll", handleScroll);
-  //     return () => window.removeEventListener("scroll", handleScroll);
-  //   }, [lastScrollY]);
 
   return (
     <>
       <header ref={navbarRef} id="navbar" className="nav-fixed nav-hidden">
         <nav>
-          <ul>
-            <li>
+          <ul ref={ulRef} className="">
+            <li ref={liRef}>
               <a href="#home">Home</a>
             </li>
-            <li>
+            <li ref={liRef}>
               <a href="#about">About</a>
             </li>
-            <li>
+            <li ref={liRef}>
               <a href="#projects">Projects</a>
             </li>
-            <li>
+            <li ref={liRef}>
               <a href="#contact">Contact</a>
             </li>
           </ul>

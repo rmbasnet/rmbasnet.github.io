@@ -5,8 +5,45 @@
   width: 100%;
   transition: top 10.0s ease-out 5s; /* Smooth transition */
   z-index: 1000;
+
 }
 
 .nav-hidden {
-  top: -333px; /* Adjust this value based on your navbar height */
+    top: -333px; 
+}
+
+.ul-list{
+  margin-top: 10%;
+  margin-bottom: 10%;
+  list-style-type: none;
+  
+}
+.li-list li{
+  // opacity: 0;
+    animation: fadeInUp 0.6s ease forwards;
+    margin: 2rem 0 2rem 0;
+    list-style-type: none;
+
+}
+
+.li-list a {
+    text-decoration: none;
+    color: #1a1a1a;
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.li-list a:hover {
+    color: white;
+    background: linear-gradient(135deg, #d2daff 0%, #a2984b 100%);
+    transform: translateX(10px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+.li-list a:hover::after {
+    width: 100%;
 }

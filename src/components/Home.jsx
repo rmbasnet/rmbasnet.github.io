@@ -10,11 +10,21 @@ import "../style/home.scss";
 
 function Home() {
   return (
-    <div className="hero-wrapper">
-      <Shader className="shader-bg" style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', zIndex: 0 }}>
+    <div className="hero-wrapper" id="home">
+      <Shader
+        className="shader-bg"
+        style={{
+          position: "fixed",
+          top: 0,
+          left: 0,
+          width: "100%",
+          height: "100vh",
+          zIndex: 0,
+        }}
+      >
         <ChromaFlow />
       </Shader>
-      <div className="container" style={{ position: 'relative', zIndex: 1 }}>
+      <div className="container" style={{ position: "relative", zIndex: 1 }}>
         <div className="name-style">
           <p>Hello! I'm</p>
           <span>Riam Basnet</span>
