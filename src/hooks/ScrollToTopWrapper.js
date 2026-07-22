@@ -1,4 +1,4 @@
-import useScrollToTop from './useScrollToTop';
+import useScrollToTop from './useScrollToTop.js';
 
 export default function ScrollToTopWrapper({ children }) {
   useScrollToTop();
