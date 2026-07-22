@@ -19,7 +19,7 @@ body {
     margin: 0;
     font-family: 'Inter', sans-serif;
     font-size: 1.5rem;
-    background-color: $primary-color;
+    background-color: #e8eddf2e;
 }
 
 .hero-wrapper {
@@ -44,8 +44,10 @@ body {
   .container {
     position: relative;
     z-index: 1;
-    display: grid;
-    place-content: center;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 }
 

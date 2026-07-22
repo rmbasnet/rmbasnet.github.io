@@ -34,13 +34,13 @@
 }
 
 .project-card {
-  background: #e8eddfb9;
+  // background: #e8eddfb9;
   border-radius: 12px;
   padding: 30px;
   margin-top: 1rem;
   margin-bottom: 1rem;
   transition: all 0.3s ease;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 5px 5px rgba(0, 0, 0, 0.3);
   position: relative;
   backdrop-filter: transparent(5px);
 
