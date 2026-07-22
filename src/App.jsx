@@ -5,7 +5,7 @@ import Navbar from "./components/Navbar";
 import About from "./components/About";
 import Contact from "./components/Contact";
 import Projects from "./components/Projects";
-import ScrollToTopWrapper from "./hooks/scrollToTopWrapper";
+import ScrollToTopWrapper from "./hooks/ScrollToTopWrapper.js";
 
 function App() {
   return (
