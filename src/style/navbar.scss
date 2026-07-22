@@ -2,7 +2,6 @@
 
 #navbar {
   position: fixed;
-  width: 100%;
   transition: top 10.0s ease-out 5s; /* Smooth transition */
   z-index: 1000;
 
@@ -23,10 +22,11 @@
     animation: fadeInUp 0.6s ease forwards;
     margin: 2rem 0 2rem 0;
     list-style-type: none;
-
-}
-
-.li-list a {
+    
+    
+  }
+  
+  .li-list a {
     text-decoration: none;
     color: #1a1a1a;
     display: inline-block;
@@ -34,16 +34,18 @@
     border-radius: 4px;
     transition: all 0.3s ease;
     position: relative;
+    
 }
 
 .li-list a:hover {
-    color: white;
-    background: linear-gradient(135deg, #d2daff 0%, #a2984b 100%);
+    color: #1a1a1a;
+    backdrop-filter: blur(10px);
+    background: #E8EDDF;
     transform: translateX(10px);
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-}
-
-
-.li-list a:hover::after {
+    border: 1px solid #1a1a1a;
+  }
+  
+  
+  .li-list a:hover::after {
     width: 100%;
 }
