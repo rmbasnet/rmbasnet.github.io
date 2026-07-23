@@ -3,6 +3,7 @@ import ProjectCard from "./ProjectCard";
 import "../style/Project.scss";
 import { DotsVertical } from "@untitledui/icons";
 import { div } from "three/src/nodes/math/OperatorNode.js";
+import Carousel from "../component/Carousel";
 
 function Projects() {
   const projectData = [
@@ -39,6 +40,15 @@ function Projects() {
   return (
     <div className="project-div">
       <h1>Projects</h1>
+      <Carousel
+        baseWidth={970}
+        autoplay={false}
+        autoplayDelay={3000}
+        pauseOnHover={false}
+        loop={false}
+        round={false}
+      />
+
       <ul>
         {projectData.map((item) => {
           return (

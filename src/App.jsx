@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Home from "./components/Home";
 import Navbar from "./components/Navbar";
-import About from "./components/About";
+import About from "./components/About.jsx";
 import Contact from "./components/Contact";
 import Projects from "./components/Projects";
 import ScrollToTopWrapper from "./hooks/ScrollToTopWrapper.js";
