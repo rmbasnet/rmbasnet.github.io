@@ -1,143 +1,138 @@
-.carousel-container {
-  position: relative;
-  overflow: hidden;
-  border: 1px solid #555;
-  border-radius: 24px;
-  padding: 16px;
-  --outer-r: 24px;
-  --p-distance: 12px;
-}
-
-.carousel-track {
-  display: flex;
-}
-
-.carousel-item {
+.carousel {
   position: relative;
   display: flex;
-  flex-shrink: 0;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-between;
-  border: 1px solid #555;
-  border-radius: calc(var(--outer-r) - var(--p-distance));
-  background-color: #1B1722;
-  overflow: hidden;
-  cursor: grab;
-}
-
-.carousel-item:active {
-  cursor: grabbing;
-}
-
-.carousel-container.round {
-  border: 1px solid #555;
-}
-
-.carousel-item.round {
-  background-color: #1B1722;
-  position: relative;
-  bottom: 0.1em;
-  border: 1px solid #555;
   justify-content: center;
   align-items: center;
-  text-align: center;
+  /* width: 600px; */
+  height: 400px;
+backdrop-filter: blur(10px);
+
 }
 
-.carousel-item-header.round {
-  padding: 0;
-  margin: 0;
-}
-
-.carousel-indicators-container.round {
-  position: absolute;
-  z-index: 2;
-  bottom: 3em;
-  left: 50%;
-  transform: translateX(-50%);
-}
-
-.carousel-indicator.active {
-  background-color: #333333;
-}
-
-.carousel-indicator.inactive {
-  background-color: rgba(51, 51, 51, 0.4);
-}
-
-.carousel-item-header {
-  margin-bottom: 16px;
-  padding: 20px;
-  padding-top: 20px;
-}
-
-.carousel-icon-container {
-  display: flex;
-  height: 28px;
-  width: 28px;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  background-color: #fff;
-}
-
-.carousel-icon {
-  height: 16px;
-  width: 16px;
-  color: #120F17;
-}
-
-.carousel-item-content {
-  padding: 20px;
-  padding-bottom: 20px;
-}
-
-.carousel-item-title {
-  margin-bottom: 4px;
-  font-weight: 900;
-  font-size: 18px;
-  color: #fff;
-}
-
-.carousel-item-description {
-  font-size: 14px;
-  color: #fff;
-}
-
-.carousel-indicators-container {
-  display: flex;
+.slide {
+  border-radius: 20px; 
+  box-shadow: 0px 0px 7px #6666663e;
   width: 100%;
-  justify-content: center;
+  height: 100%;
+  padding: 60px;
+  
 }
 
-.carousel-indicators {
-  margin-top: 16px;
-  display: flex;
-  width: 150px;
-  justify-content: space-between;
-  padding: 0 32px;
+.slide a{
+  text-decoration: none;
+
 }
 
-.carousel-indicator {
-  height: 8px;
-  width: 8px;
-  border: none;
-  padding: 0;
-  appearance: none;
-  border-radius: 50%;
+.slide-hidden {
+  display: none;
+}
+
+.arrow {
+  position: absolute;
+  filter: drop-shadow(0px 0px 5px #5555555a);
+  width: 2rem;
+  height: 2rem;
+  color: white;
+}
+
+.arrow:hover {
   cursor: pointer;
-  transition: background-color 150ms;
 }
 
-.carousel-indicator:focus-visible {
-  outline: 2px solid #fff;
-  outline-offset: 2px;
+.arrow-left {
+  left: 1rem;
 }
 
-.carousel-indicator.active {
-  background-color: #fff;
+.arrow-right {
+  right: 1rem;
 }
 
-.carousel-indicator.inactive {
-  background-color: #555;
+.indicators {
+  display: flex;
+  position: absolute;
+  bottom: 1rem;
+}
+
+.indicator {
+  /* background-color: white; */
+  height: 0.5rem;
+  width: 0.5rem;
+  border-radius: 100%;
+  border: none;
+  outline: none;
+  box-shadow: 0px 0px 5px #555;
+  margin: 0 0.2rem;
+  cursor: pointer;
+}
+
+.indicator-inactive {
+  background-color: grey;
+}
+
+/* Hover / interaction enhancements */
+.carousel .slide {
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+  will-change: transform;
+}
+
+.carousel .slide:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+}
+
+/* make anchors inside slides feel interactive */
+.slide a.social-card {
+  display: block;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.slide a.social-card:hover {
+  transform: translateY(-6px);
+}
+
+/* arrows become more prominent on hover */
+.arrow {
+  transition: transform 0.18s ease, filter 0.18s ease, color 0.18s ease, opacity 0.18s ease;
+  opacity: 0.85;
+}
+
+.arrow:hover {
+  transform: translateY(-2px) scale(1.12);
+  filter: drop-shadow(0px 10px 30px rgba(0, 0, 0, 0.45));
+  opacity: 1;
+}
+
+/* indicators: subtle scale + color feedback */
+.indicator,
+.indicator-inactive {
+  transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+}
+
+.indicator:hover {
+  transform: scale(1.4);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.28);
+  background-color: #ffffff;
+}
+
+.indicator-inactive:hover {
+  transform: scale(1.2);
+  opacity: 0.95;
+}
+
+/* subtle focus styles for keyboard users */
+.indicator:focus,
+.arrow:focus,
+.slide a:focus {
+  outline: 2px solid rgba(108, 140, 245, 0.35);
+  outline-offset: 3px;
+}
+
+/* micro animation for card icon when parent slide is hovered */
+.social-card .card-icon {
+  transition: transform 0.35s ease, background 0.35s ease;
+}
+
+.slide:hover .social-card .card-icon {
+  transform: scale(1.08) rotate(3deg);
 }
