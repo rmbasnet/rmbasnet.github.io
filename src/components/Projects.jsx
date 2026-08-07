@@ -1,9 +1,55 @@
 import React from "react";
 import "../style/Project.scss";
-import { DotsVertical } from "@untitledui/icons";
-import { div } from "three/src/nodes/math/OperatorNode.js";
 import Carousel from "../component/Carousel";
-import BorderGlow from "../component/BorderGlow";
+import LogoLoop from "../component/LogoLoop";
+import {
+  SiReact,
+  SiNextdotjs,
+  SiTypescript,
+  SiTailwindcss,
+  SiVercel,
+  SiDocker,
+  SiGithub,
+  SiJavascript,
+  SiPhp,
+  SiSqlite,
+  SiPython,
+  SiIos,
+  SiApple,
+  SiWinamp,
+} from "react-icons/si";
+const techLogos = [
+  { node: <SiReact />, title: "React", href: "https://react.dev" },
+  { node: <SiNextdotjs />, title: "Next.js", href: "https://nextjs.org" },
+  { node: <SiVercel />, title: "Vercel", href: "https://vercel.com" },
+  { node: <SiDocker />, title: "Docker", href: "https://www.docker.com" },
+  { node: <SiGithub />, title: "Github", href: "https://github.com" },
+  {
+    node: <SiJavascript />,
+    title: "JavaScript",
+    href: "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+  },
+  {
+    node: <SiPhp />,
+    title: "PHP",
+    href: "https://www.php.net",
+  },
+  {
+    node: <SiSqlite />,
+    title: "SQLite",
+    href: "https://sqlite.org",
+  },
+  {
+    node: <SiPython />,
+    title: "Python",
+    href: "https://python.org",
+  },
+  {
+    node: <SiApple />,
+    title: "Apple",
+    href: "https://apple.com",
+  },
+];
 
 function Projects() {
   return (
@@ -11,6 +57,19 @@ function Projects() {
       <h3>Projects</h3>
       <br />
       <Carousel />
+      <br />
+      <LogoLoop
+        logos={techLogos}
+        speed={100}
+        direction="left"
+        logoHeight={60}
+        gap={60}
+        hoverSpeed={0}
+        scaleOnHover
+        // fadeOut
+        fadeOutColor="#ffffff"
+        ariaLabel="Technology partners"
+      />
     </div>
   );
 }
