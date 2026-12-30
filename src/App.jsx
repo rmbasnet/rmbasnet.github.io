@@ -6,6 +6,7 @@ import About from "./components/About.jsx";
 import Contact from "./components/Contact";
 import Projects from "./components/Projects";
 import ScrollToTopWrapper from "./hooks/ScrollToTopWrapper.js";
+import Experience from "./component/Experience.jsx";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
         </ScrollToTopWrapper>
       </BrowserRouter>
       <About />
+      <Experience />
       <Projects />
       <Contact />
     </>

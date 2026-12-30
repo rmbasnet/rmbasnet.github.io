@@ -2,6 +2,7 @@ import React from "react";
 import "../style/Project.scss";
 import Carousel from "../component/Carousel";
 import LogoLoop from "../component/LogoLoop";
+import MagicBento from "../component/MagicBento";
 import {
   SiReact,
   SiNextdotjs,
@@ -55,8 +56,25 @@ function Projects() {
   return (
     <div className="project-div">
       <h3>Projects</h3>
-      <br />
-      <Carousel />
+
+      <MagicBento
+        theme={"light"}
+        columns={4}
+        rowHeight={180}
+        gap={12}
+        radius={24}
+        enableBorderGlow
+        enableSpotlight={false}
+        spotlightRadius={220}
+        clickEffect
+        enableStars={false}
+        particleCount={24}
+        enableTilt={false}
+        enableMagnetism={false}
+        textAutoHide
+        intro
+      />
+      {/* <Carousel /> */}
       <br />
       <LogoLoop
         logos={techLogos}
