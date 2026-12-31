@@ -54,7 +54,7 @@ const techLogos = [
 
 function Projects() {
   return (
-    <div className="project-div">
+    <div className="project-div" id="projects">
       <h3>Projects</h3>
 
       <MagicBento

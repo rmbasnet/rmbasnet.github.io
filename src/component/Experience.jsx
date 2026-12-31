@@ -51,7 +51,11 @@ const Experience = () => {
         <h2 className="h" style={{ marginBottom: 0 }}>
           Experience
         </h2>
-        <a className="resume-btn" href="#" download>
+        <a
+          className="resume-btn"
+          href="./Resume.pdf"
+          download="riam-basnet-resume"
+        >
           Download résumé
         </a>
       </div>

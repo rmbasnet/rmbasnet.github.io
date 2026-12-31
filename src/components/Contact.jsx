@@ -3,7 +3,7 @@ import SocialCards from "./SocialCards.jsx";
 
 function Contact() {
   return (
-    <div>
+    <div id="contact">
       <SocialCards />
     </div>
   );
