@@ -89,27 +89,27 @@ const DEFAULT_ITEMS = [
   {
     id: 2,
     title: "Movies LogBook",
-    url: "https://github.com/rmbasnet/LogBook",
+    url: "https://github.com/rmbasnet/Exoplanet-Finder",
     description:
-      "Full-stack movie diary application featuring personalized dashboard, and integration with the TMDb API. Engineered a RESTful API with Express.js to handle CRUD operations for user movie logs, reviews, and ratings. Built a responsive React frontend with state management via Context API, allowing users to dynamically search, add, and edit their film entries.",
+      "Streamlit app that looks for signs of planets orbiting other stars, using brightness measurements from NASA's Kepler space telescope. It downloads the light curve of a chosen Kepler star and runs a Box Least Squares search for the small, repeating dips in brightness that a planet causes when it passes in front of its star, then reports the orbital period, depth and duration of the strongest signal. It also scores labelled or uploaded light curves with two machine learning models, a 1D convolutional neural network built in PyTorch and a random forest baseline, with the neural network finding all 5 planets in the 570-star test set with 2 false alarms.",
     colSpan: 2,
     rowSpan: 2,
   },
   {
     id: 3,
-    title: "Library Booking App",
-    url: "https://github.com/badr21k/Library-room-booking",
+    title: "Heart Disease Predictor",
+    url: "https://github.com/rmbasnet/HeartDiseasePredictor",
     description:
-      "Web app optimised for booking rooms in the library with student email. Developed in HTML, CSS, and Javascript.",
+      "Estimate heart disease risk from a patient's clinical data. Enter age, symptoms, vitals and exercise test results, and a Random Forest model trained on clinical datasets will assess the risk. This tool is for educational purposes only and is not a medical diagnosis.",
     colSpan: 2,
     rowSpan: 2,
   },
   {
     id: 4,
-    title: "Notebook App",
-    url: "https://github.com/rmbasnet/NotesBook",
+    title: "Credit Fraud Detector",
+    url: "https://github.com/rmbasnet/CreditFraud",
     description:
-      "Full-stack movie diary application featuring personalized dashboard, and integration with the TMDb API. Engineered a RESTful API with Express.js to handle CRUD operations for user movie logs, reviews, and ratings. Built a responsive React frontend with state management via Context API, allowing users to dynamically search, add, and edit their film entries.",
+      "...",
     colSpan: 2,
     rowSpan: 2,
   },
